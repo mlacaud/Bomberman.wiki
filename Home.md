@@ -14,18 +14,16 @@ SDL :
 $ sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev
 ```
 
-## Lancement du jeu : ##
+## Compilation ##
 Depuis le répertoire principal : 
 ```
 $ cd ./bomberman
-```
-La première fois : 
-```
 $ make
 ```
-
-Lancement : 
+## Lancement du jeu : ##
+Depuis le répertoire principal, si le jeu est compilé : 
 ```
+$ cd ./bomberman
 $ ./bin/bomberman
 ```
 
