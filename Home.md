@@ -13,9 +13,14 @@ SDL :
 ```
 $ sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev
 ```
+## Git ##
+Pour cloner le répertoire :
+```
+$ git clone https://github.com/mlacaud/Bomberman.git
+```
 
 ## Compilation ##
-Depuis le répertoire principal : 
+Depuis le répertoire principal cloné : 
 ```
 $ cd ./bomberman
 $ make
